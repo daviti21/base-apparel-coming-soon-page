@@ -1,0 +1,551 @@
+ body{
+    font-family: 'Josefin Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: hsl(0, 0%, 98%);
+    width: 100%;
+     font-size: 1rem;;
+     background-image: url('./back.svg');
+    background-repeat: no-repeat;
+    background-position: bottom center;
+     
+ }
+
+ .container{
+    width: 100%;
+     margin: 2rem auto 0;
+    height: 100%;
+ }
+
+ .section1{
+    width: 100%;
+    margin: 0 auto;
+    height: 100%;
+      position : relative;
+ }
+
+ .section2{
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    background-color: #fff6f5;
+     height: auto;
+   
+    position : relative;
+    display: flex;
+      flex-direction: column;
+      justify-content: center;
+       padding-bottom: 3rem;
+   }
+
+ .box{
+ 
+   width: 70%;
+   margin: 0 auto;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .minbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+ }
+
+ .btnbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+     position: absolute;
+     width: 30%;
+       right: 14%;
+        
+ }
+
+ #moblog{
+ position: relative;
+    margin-bottom: 2rem;;
+  left: 2rem;
+  width: 140px;
+  z-index: 10;
+ }
+
+ .profileimg{
+    width: 100%;
+    margin: 2rem auto 0;
+    display: block;
+      position: relative;
+ }
+
+ .title{
+    text-align: center;
+    font-size: 3rem;
+    margin: 3rem auto 0;
+    max-width: 6ch;
+    color:#dabbbd;
+   font-weight: 300;
+   position: relative;
+ }
+
+ .blacktxt{
+    color: #403738;
+    font-weight: 400;
+ }
+
+ .com{
+    margin-left: -4%;
+ }
+
+ .text {
+    color:#dabbbd;
+    font-size: 1.15rem;
+    text-align: center;
+    line-height: 25px;;
+ }
+
+ #err{
+    width: 24px;
+    height: 24px;
+     z-index: 11;
+     
+ 
+ }
+#arrbox{
+     width: 20px;
+    height: 35px;
+    position: absolute;
+    right: 0;
+     z-index: 10;
+     
+    border: none;
+    border-radius: 45%;
+    background: #F4ACAD;
+background: linear-gradient(180deg,rgb(243, 186, 186) 0%, rgb(245, 176, 176) 11%);
+}
+
+
+::placeholder {
+  color: #dcc7c8;
+   padding-left: 10px;
+}
+
+#email{
+    width: 100%;
+    position: relative;
+    margin:  0 auto;
+    height: 50px;
+    border-radius: 40px;
+    border: 2px solid #e7d5d7;
+    font-size:1.11rem ;
+     outline: none;
+     padding: auto;
+     
+}
+
+img{
+   display: block;
+}
+
+ #emailform{
+    margin: 0 auto;
+     width: 100%;
+     height: 50px;
+     border-radius: 40px;
+    
+     display: flex;
+     flex-direction: row;
+ justify-content: space-around;
+     align-items: center;
+     position: relative;
+     
+ }
+
+ #errtext{
+    color: #e6a6a7;
+     
+ }
+
+ #email:active :focus{
+    border: 2px solid #e7d5d7;
+ }
+
+ #err, #errtext{
+    display: none;
+ } 
+
+  @media screen and (max-width: 786px) {
+   .text{
+      font-size: 1.2rem;
+      max-width: 48ch;
+      text-align: center;
+      margin: 3rem auto;
+   }
+
+   #err{
+      width: 22px;
+      height: 22px;
+      margin-right: 5rem;
+   }
+
+   #arrbox{
+     right: 0;
+      width: 75px;
+    height: 55px;
+    display: flex;
+ justify-content: center;
+    align-items: center;
+    position: re;
+   }
+
+   .arpic{
+       width: 13px;
+   }
+
+   .btnbox{
+   display: flex;
+      justify-content: space-around;
+      right: 0;
+   width:40%;
+
+     z-index: 12;
+    
+   }
+   #emailform{
+      display: flex;
+      flex-direction: row;
+        
+   }
+   #email{
+      width: 90%;
+      position: absolute;
+   }
+  }
+  
+
+  @media screen and (max-width: 530px){
+   .text{
+      font-size: 1.11rem;
+     max-width: 40ch;
+      text-align: center;
+      margin: 3rem auto;
+   }
+
+   .title{
+      font-size: 2.8rem;
+       
+    }
+
+    #moblog{
+      width: 32%;
+    }
+
+    #email{
+    font-size: 1rem;
+   }
+
+   #err{
+      width: 22px;
+      height: 22px;
+      margin-left: 1.4rem;
+   }
+
+  } 
+
+   @media screen and (max-width: 455px){
+    .title{
+      font-size: 2.5rem;
+       
+    }
+
+    .text{
+      font-size: 1.05rem;
+      max-width: 30ch;
+      text-align: center;
+      margin: 3.2rem auto;
+   }
+     #moblog{
+     
+    width: 34%
+   }
+
+   #arrbox{
+     width: 58px;
+    height: 48px;
+     
+    border-radius: 48%;
+     
+   }
+
+   #email{
+    font-size: 0.9rem;
+    height: 45px;
+   }
+#errtext{
+   font-size: 0.9rem;
+}
+
+#err{
+      width: 21px;
+      height: 21px;
+      margin-left: 1rem;
+   }
+
+   
+}
+
+   @media screen and (max-width: 345px){
+.title{
+      font-size: 2.2rem;
+       
+    }
+
+    .text{
+      font-size: 0.95rem;
+      max-width: 30ch;
+       
+      margin: 2.5rem auto;
+      line-height: 18px;
+   }
+
+   #moblog{
+     
+    width: 40%
+   }
+
+   .box{
+   width: 80%;
+   }
+
+   .btnbox{
+     width: 40%;
+       
+   }
+
+   #email{
+    font-size: 0.9rem;
+    height: 42px;
+   }
+   #arrbox{
+     width: 58px;
+    height: 45px;
+    
+    border-radius: 48%;
+     
+   }
+
+   #err{
+      width: 18px;
+      height: 18px;
+      margin-left: 1.2rem;
+   }
+
+   
+}
+
+@media screen and (min-width: 769px ){
+   
+ .container{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+   margin: 0rem;
+   height: 100vh;
+ }
+
+ .section1{
+   width: 75%;
+     height: 100%;
+ }
+
+ .section2{
+     
+     
+   padding-bottom: 0;
+  
+    margin: 0;
+     height: 100vh;
+     display: flex;
+      flex-direction: column;
+      justify-content: center;
+    
+ }
+ .profileimg{
+    width: 100%;
+    margin-top: -0.01rem;
+   height: 100%;
+ }
+
+ #deslog{
+   width: 25%;
+   margin-top: -2rem;
+   margin-left: 7%;
+ }
+
+ .title{
+      font-size: 3.2rem;
+      letter-spacing: 20px;
+     margin-top: 2rem;
+      text-align: start;
+     margin-left: 2rem;
+ }
+
+ .text{
+      font-size: 0.93rem;
+      max-width: 40ch;
+      text-align: start;
+      margin-left: 2.5rem;
+ }
+
+ .btnbox{
+     width: 40%;
+      display: flex;
+      justify-content: space-between;
+      right: 0;
+     position: absolute;
+       margin-left:-3.6rem ;
+        
+ }
+   .box{
+    width: 75%;
+    text-align: center;
+    margin-left: 2rem;
+     margin-top: 3rem;
+    }
+
+    #arrbox{
+     width: 60px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+
+   #email{
+   height: 40px;
+   font-size: 0.87rem;
+    
+ }
+   #errtext{
+   text-align: start;
+   font-size: 0.8rem;
+ }
+ #err{
+      width: 19px;
+      height: 19px;
+       
+ }
+  #emailform{
+     width: 100%;
+  display: flex;
+     flex-direction: row;
+     justify-content: space-around;
+     align-items: center;
+     position: relative;
+   
+}
+}
+ @media screen and (min-width: 969px ){
+    .container{
+    width: 100%;
+   margin: 0rem;
+ }
+
+ .section2{ 
+   padding-bottom: 0;
+ }
+  
+
+ #deslog{
+   width: 22%;
+   margin-top: 4rem;
+   margin-left: 10%;
+    
+ }
+
+ .title{
+     margin-left: 3.5rem; 
+ }
+
+ .text{   
+      margin-left: 3.2rem;
+ }
+
+   .box{
+    width: 68%;
+    margin-left: 2.5rem;
+    }
+
+      #arrbox{
+     width: 69px;
+    height: 50px;
+    
+   }
+
+   #email{
+   height: 42px;
+ }
+   #errtext{
+   font-size: 0.84rem;
+ }
+ #err{
+      width: 22px;
+      height: 22px;
+       
+ }
+ .btnbox{
+   width: 45%;
+       margin-left:-5.5rem ;
+ }
+ }
+
+
+ @media screen and (min-width: 1069px ){
+ 
+ .section1{
+   width: 65%;
+   
+ }
+
+  
+ #deslog{
+   width: 22%;
+   margin-left: 9rem;
+ }
+
+  
+
+
+ .title{
+      font-size: 4rem;
+     margin-left: 8.5rem;
+ }
+
+ .text{
+      margin-left: 8.2rem;
+ }
+
+ .btnbox{
+       margin-left:-3.6rem ;
+ }
+   .box{
+    width: 55%;
+    margin-left: 7.5rem;
+    }
+
+     
+
+    
+   #errtext{
+   font-size: 0.9rem;
+ }
+ #err{
+      width: 23px;
+      height: 23px;
+       
+ }
+ }
+
+ 
