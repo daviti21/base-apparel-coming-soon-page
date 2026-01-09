@@ -31,7 +31,7 @@ window.addEventListener('resize', handleResize);
     emailInput.style.paddingLeft = "1rem";
 
  arrBox.addEventListener('click', function() {
-const simbol = /[@]/;
+const simbol = /^[a-zA-Z0-9]+@(gmail|email)\.com$/;
       if (!simbol.test(emailInput.value)) {
             emailInput.style.border = "2px solid red";
             errtext.style.display = "block";
