@@ -168,9 +168,7 @@ img{
      
  }
 
- #email:active :focus{
-    border: 2px solid #e7d5d7;
- }
+  
 
  #err, #errtext{
     display: none;
@@ -529,6 +527,7 @@ img{
 
  .btnbox{
        margin-left:-3.6rem ;
+       width: 30%;
  }
    .box{
     width: 55%;

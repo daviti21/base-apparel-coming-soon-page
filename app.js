@@ -30,20 +30,21 @@ window.addEventListener('resize', handleResize);
     
     emailInput.style.paddingLeft = "1rem";
 
- arrBox.addEventListener('click', function() {
+  document.getElementById("emailform").addEventListener('submit', function(e) {
+
+  e.preventDefault()
 const simbol = /^[a-zA-Z0-9]+@(gmail|email)\.com$/;
       if (!simbol.test(emailInput.value)) {
             emailInput.style.border = "2px solid red";
             errtext.style.display = "block";
             err.style.display = "block";
+      }else{
+         emailInput.style.border = " 2px solid #e7d5d7";
+            errtext.style.display = "none";
+            err.style.display = "none";
       }
 
-      setTimeout(function() {
-             errtext.style.display = "none";
-           err.style.display = "none";
-            emailInput.style.border = "2px solid hsl(0, 36%, 70%)";
-            emailInput.value = "";
-      }, 2000);
+     
  }) 
 
 
